@@ -1,0 +1,35 @@
+# robots.txt for SetMatic - Set Theory Calculator
+# https://setmatic.vercel.app/
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /lib/
+
+# Disallow certain file types
+Disallow: /*.js$
+Disallow: /*.css$
+Disallow: /*.json$
+
+# Allow crawling of images
+Allow: /lib/imgs/
+
+# Crawl-delay (optional, helps prevent server overload)
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://setmatic.vercel.app/sitemap.xml
+
+# Googlebot specific rules
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# Google Image Bot
+User-agent: Googlebot-Image
+Allow: /lib/imgs/
+
+# Bingbot specific rules
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
